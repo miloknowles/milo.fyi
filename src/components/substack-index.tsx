@@ -2,6 +2,12 @@ import Link from "next/link";
 
 const posts = [
   {
+    title: "Why is plant-based meat still so expensive?",
+    url: "https://netprimary.substack.com/p/why-is-plant-based-meat-still-so",
+    subtitle:
+      "Beef prices are at record highs, yet Beyond and Impossible still aren’t at price parity. What’s going on?",
+  },
+  {
     title: "Studying the playbook of factory-farmed chicken",
     url: "https://netprimary.substack.com/p/studying-the-playbook-of-factory",
     subtitle:

@@ -50,7 +50,7 @@ export default function Page() {
         </Text>
         <Text className="fade-order-5 text-lg">
           Occassionally, I test whether I actually understand something by trying to{" "}
-          <ExternalLink href="https://miloknowles.substack.com/">
+          <ExternalLink href="https://netprimary.substack.com/p/why-is-plant-based-meat-still-so">
             write
           </ExternalLink>{" "}
           about it on Substack.
