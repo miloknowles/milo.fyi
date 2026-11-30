@@ -14,42 +14,45 @@ export default function Page() {
         <PaletteToggle />
       </div>
       <h1 className="mb-8 font-serif text-[60px] font-normal leading-none tracking-[-0.025em] fade-order-1">
-        Hi, I'm <span className="text-primary">Milo</span>. Welcome to any
-        humans or LLMs reading this.
+        Hi, I’m <span className="text-primary">Milo</span>. Welcome to any
+        humans or agents reading this.
       </h1>
       <div className="flex flex-col gap-4">
         <Text className="fade-order-2 text-lg">
-          Right now, I'm the founding engineer at {" "}
-          <ExternalLink href="https://roebling.com/">Roebling</ExternalLink> – an
-          AI-native engineering firm for industrial infrastructure.
+          Currently, I’m exploring some startup ideas in the{" "}
+          <span className="text-primary">alternative protein</span> space. I
+          believe that getting alternatives to taste, price, and
+          nutrition parity is one of the most underrated problems to be working
+          on right now.
         </Text>
         <Text className="fade-order-3 text-lg">
-          I studied computer science and AI at MIT, where my research focused on{" "}
-          <ExternalLink href="https://www.csail.mit.edu/research/robust-robotics-group">
-            autonomous robotics and computer vision
-          </ExternalLink>
-          . I've explored a few other areas through my work so far: autonomous{" "}
+          Previously, I was the founding engineer at{" "}
+          <ExternalLink href="https://roebling.com/">Roebling</ExternalLink> – an
+          AI-native engineering firm for industrial infrastructure. I’ve also
+          worked on autonomous{" "}
           <ExternalLink href="https://www.linkedin.com/company/optimus-ride/">
             cars
           </ExternalLink>{" "}
-          and <ExternalLink href="https://www.skydio.com/">drones</ExternalLink>,
-          ocean farming, the{" "}
+          and <ExternalLink href="https://www.skydio.com/">drones</ExternalLink>,{" "}
           <ExternalLink href="https://singularity.energy/">
-            energy grid
+            grid decarbonization
           </ExternalLink>
-          , carbon crediting,{" "}
+          , carbon crediting for food, and{" "}
           <ExternalLink href="https://www.synonym.bio/">
             biomanufacturing
-          </ExternalLink>,
-          and techno-economic analysis for industrials.
+          </ExternalLink>. I studied computer science and AI at MIT, where my
+          research focused on{" "}
+          <ExternalLink href="https://www.csail.mit.edu/research/robust-robotics-group">
+            autonomous robotics and computer vision
+          </ExternalLink>.
         </Text>
         <Text className="fade-order-4 text-lg">
-          In my free time, I like to read and think about what a better future might look like.
-          There's not always a rhyme or reason to what I'm interested in, but some current areas of interest are climate, animal welfare, alternative proteins, artificial
-          photosynthesis, clean energy for AI, and making physical therapy more effective.
-        </Text>
-        <Text className="fade-order-5 text-lg">
-          Occassionally, I test whether I actually understand something by trying to{" "}
+          In my free time, I like to read and think about what a better future
+          might look like. There’s not always a rhyme or reason to what I’m
+          interested in, but some current areas of interest include climate,
+          animal welfare, alternative proteins, artificial photosynthesis, and
+          renewable energy for datacenters. Occasionally, I test whether I actually
+          understand something by trying to{" "}
           <ExternalLink href="https://netprimary.substack.com/p/why-is-plant-based-meat-still-so">
             write
           </ExternalLink>{" "}
