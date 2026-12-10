@@ -1,4 +1,11 @@
 import type { Metadata } from "next";
+import { EB_Garamond } from "next/font/google";
+
+const ebGaramond = EB_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+});
 
 export const metadata: Metadata = {
   title: "The Essays of Paul Graham",
@@ -14,20 +21,32 @@ const volumes = [
 
 export default function PgEssaysPage() {
   return (
-    <section className="py-8">
+    <section className={`${ebGaramond.className} py-8 text-base sm:text-lg`}>
       <header className="mb-10">
-        <p className="mb-3 text-sm uppercase tracking-[0.18em] text-primary">
+        <p className="mb-3 text-center text-sm italic text-muted-foreground">
           Last updated on December 10, 2026
         </p>
-        <h1 className="font-serif text-5xl font-normal leading-tight tracking-tight sm:text-6xl">
+        <h1 className="text-center text-4xl font-normal leading-tight sm:text-5xl">
           The Essays of Paul Graham
         </h1>
-        <p className="mt-6 max-w-prose text-lg leading-relaxed text-muted-foreground">
-          Paul Graham&apos;s essays are among the most impactful things I&apos;ve
-          read. I recently compiled them into three hardcover volumes to give
-          to someone as a gift. You can download each of the volumes below in
-          PDF format, or download everything as a single file to send to your
-          Kindle. You can
+        <p className="mt-6 text-justify leading-[1.55] [hyphens:auto] text-muted-foreground">
+          Paul Graham&apos;s essays are among the most{" "}
+          <a
+            href="https://paulgraham.com/greatwork.html"
+            target="_blank"
+            rel="noreferrer"
+            className="underline underline-offset-4 hover:text-foreground"
+          >
+            impactful
+          </a>{" "}
+          things I&apos;ve read. I had Claude compile them into three hardcover
+          volumes to give to someone as a gift, and figured others might enjoy
+          reading them in this format also. As of December 2026, the collection
+          included 232 essays totaling 2,003 pages and about 570,000 words: 647 pages in
+          Volume I, 699 in Volume II, and 657 in Volume III.
+          <br />
+          You can download each of the volumes below in PDF format, or
+          download everything as a single file to send to your Kindle. You can
           read all of the original essays{" "}
           <a
             href="https://www.paulgraham.com/articles.html"
@@ -42,11 +61,10 @@ export default function PgEssaysPage() {
       </header>
 
       <section className="mt-12 rounded-xl border border-border bg-card p-6 sm:p-8">
-        <p className="text-sm uppercase tracking-[0.18em] text-primary">
-          Ebook edition
-        </p>
-        <h2 className="mt-2 font-serif text-3xl">Read on your Kindle</h2>
-        <p className="mt-3 max-w-prose leading-relaxed text-muted-foreground">
+        <h2 className="mt-2 text-xl font-semibold [font-variant-caps:small-caps] sm:text-2xl">
+          Read on Kindle
+        </h2>
+        <p className="mt-3 text-justify leading-[1.55] [hyphens:auto] text-muted-foreground">
           Download the EPUB file with all three volumes, then upload it at the
           link below.
         </p>
@@ -54,7 +72,7 @@ export default function PgEssaysPage() {
           <a
             href="/assets/pg-essays-book/book.epub"
             download
-            className="inline-flex rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-85"
+            className="inline-flex rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
           >
             Download EPUB
           </a>
@@ -78,13 +96,13 @@ export default function PgEssaysPage() {
               className="block h-auto w-full"
             />
             <div className="flex items-center justify-between gap-4 py-3">
-              <h2 className="whitespace-nowrap font-serif text-xl sm:text-2xl">
+              <h2 className="whitespace-nowrap text-lg font-semibold [font-variant-caps:small-caps] sm:text-xl">
                 Volume {numeral} ({years})
               </h2>
               <a
                 href={`/assets/pg-essays-book/volume${number}.pdf`}
                 download
-                className="inline-flex shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-85"
+                className="inline-flex shrink-0 rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
               >
                 Download PDF
               </a>
