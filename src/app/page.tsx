@@ -62,6 +62,14 @@ export default function Page() {
       <div className="mt-8">
         <SocialLinks />
       </div>
+      <p className="mt-5 text-sm text-muted-foreground">
+        <a
+          href="/pg-essays"
+          className="underline underline-offset-4 hover:text-foreground"
+        >
+          A personal collection of Paul Graham’s essays →
+        </a>
+      </p>
       <Separator className="mt-8 mb-8 w-full" />
       <SubstackIndex />
     </section>
